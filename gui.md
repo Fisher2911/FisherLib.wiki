@@ -44,7 +44,7 @@ final GUI gui1 = GUI.chestBuilder()
 .listenClick(e -> e.getPlayer().sendMessage("clicked 1st inventory"))
 .build();
 
-final GUI gui2 = GUI.chestBuilder()
+final GUI gui2 = GUI.hopperBuilder()
 .title("GUI 2")
 .guiItems(new HashMap<>())
 .set(GUISlot.of(0), guiItem)
