@@ -48,11 +48,15 @@ The Placeholders class is used to replace placeholders in a string with the obje
 final Placeholders placeholders = new Placeholders();
 // adds the default player placeholders - {player_name} {player_health} {player_uuid}
 placeholders.load();
+
 final Placeholder itemStackAmountPlaceholder = Placeholder.fromString("itemstack_amount"); // placeholder value is "{itemstack_amount}"
 final Placeholder itemStackTypePlaceholder = Placeholder.fromString("{itemstack_type}"); // placeholder value is "{itemstack_type}"
+
 placeholders.put(ItemStack.class, itemStackAmountPlaceholder, i -> placeholders.castAndParse(ItemStack.class, ItemStack::getAmount));
 placeholders.put(ItemStack.class, itemStackAmountPlaceholder, i -> placeholders.castAndParse(ItemStack.class, ItemStack::getType));
+
 final String testString = "An item with {itemstack_amount_0} stack size and a type of {itemstack_type_0}";
 final ItemStack itemStack = new ItemStack(Material.DIAMOND, 53);
+
 final String output = placeholders.apply(testString, itemStack);
 ```
