@@ -2,7 +2,7 @@ Gradle:
 
 ```kotlin
 repositories {
-    maven("https://repo.hibiscusmc.com/releases")
+    maven("https://repo.hibiscusmc.com/snapshots")
 }
 
 dependencies {
