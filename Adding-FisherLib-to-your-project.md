@@ -7,9 +7,9 @@ repositories {
 
 dependencies {
     // common library
-    implementation("io.github.Fisher2911.FisherLib:common:v1.0.0-beta")
+    implementation("io.github.Fisher2911.FisherLib:common:1.0.0-beta")
     // gui library
-    implementation("io.github.Fisher2911.FisherLib:gui:v1.0.0-beta")
+    implementation("io.github.Fisher2911.FisherLib:gui:1.0.0-beta")
 }
 ```
 
