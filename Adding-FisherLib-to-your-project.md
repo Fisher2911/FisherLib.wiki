@@ -7,9 +7,9 @@ repositories {
 
 dependencies {
     // common library
-    implementation("io.github.Fisher2911.fisherLib:common:1.0.0-beta")
+    implementation("io.github.fisher2911.FisherLib:common:1.0.0-beta")
     // gui library
-    implementation("io.github.Fisher2911.fisherLib:gui:1.0.0-beta")
+    implementation("io.github.fisher2911.FisherLib:gui:1.0.0-beta")
 }
 ```
 
@@ -23,13 +23,13 @@ Maven:
 </repository>
 
 <dependency>
-    <groupId>io.github.Fisher2911.fisherLib</groupId>
+    <groupId>io.github.fisher2911.FisherLib</groupId>
     <artifactId>gui</artifactId>
     <version>v1.0.0-beta</version>
 </dependency>
 
 <dependency>
-    <groupId>io.github.Fisher2911.fisherLib</groupId>
+    <groupId>io.github.fisher2911.FisherLib</groupId>
     <artifactId>common</artifactId>
     <version>v1.0.0-beta</version>
 </dependency>
